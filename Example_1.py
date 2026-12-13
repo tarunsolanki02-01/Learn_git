@@ -54,11 +54,7 @@ print ('F1 score: ', f1)
 print("first commit")
 print("second commit")
 
-cm = confusion_matrix(y_test, y_pred)
 
-# Print the full confusion matrix
-print('\nConfusion Matrix:')
-print(cm)
 # In[ ]:
 
 
